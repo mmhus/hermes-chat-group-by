@@ -2,6 +2,8 @@
 
 A Hermes Desktop plugin that adds **Group by: Agent / Project / Machine** to the Chats sidebar of the redesigned interface.
 
+<img src="docs/sidebar.png" width="320" alt="The Chats sidebar grouped by project, with chat and project names hidden">
+
 - **Project** puts all chats of a project together, whichever agent they belong to. Chats outside any project get their own section.
 - **Machine** has one group per connected computer.
 - **Agent** is the list Hermes already has, unchanged.
