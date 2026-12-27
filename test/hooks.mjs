@@ -1,0 +1,3 @@
+// Stands in for the modules Hermes provides at run time.
+export async function resolve(s,c,n){ if(s==='@hermes/plugin-sdk'||s.startsWith('react')) return {url:'stub:'+s,shortCircuit:true}; return n(s,c)}
+export async function load(u,c,n){ if(u.startsWith('stub:')) return {format:'module',shortCircuit:true,source:'export const coarseElapsed=()=>({unit:"second",value:0}),host=globalThis.HOST,ROUTES_AREA="r",SIDEBAR_NAV_AREA="n",useEffect=()=>{},useRef=()=>({}),useState=v=>[v,()=>{}],SessionStatusDot=()=>null,TITLEBAR_AREAS={right:"tr"},jsx=()=>({})'}; if(u.endsWith('plugin.js')) return n(u,{...c,format:'module'}); return n(u,c)}

@@ -1,0 +1,7 @@
+name: chat-group-by
+version: "1.0.0"
+description: Group the Hermes Desktop Chats sidebar by project, machine or agent.
+author: Crashtan
+license: MIT
+homepage: https://github.com/mmhus/hermes-chat-group-by
+requires_hermes: ">=1.1.1"
